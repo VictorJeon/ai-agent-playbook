@@ -53,6 +53,7 @@ We tried headless autonomous agents. They failed 3 times. We tried "just be more
 │  in collaborative  │ │  ├─ GPT: web research     │
 │  (headed) mode     │ │  ├─ Sonnet: structuring   │
 │                    │ │  └─ Opus: complex reasoning│
+│  notify.sh ────────┼──→ Agent wakes on completion │
 └────────────────────┘ └───────────────────────────┘
 ```
 
@@ -118,6 +119,7 @@ This isn't as good as real-time collaboration, but it's structurally sound and s
 | [`HEARTBEAT.md`](./HEARTBEAT.md) | Self-reconciliation loop spec |
 | [`scripts/claude-realtime.sh`](./scripts/claude-realtime.sh) | Remote Claude Code collaboration script |
 | [`scripts/spawn.sh`](./scripts/spawn.sh) | Sub-agent task runner with self-verification |
+| [`scripts/notify.sh`](./scripts/notify.sh) | Completion notification relay (remote → local → agent wake) |
 
 ## Getting Started
 
